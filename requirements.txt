@@ -1,0 +1,11 @@
+numpy>=1.24
+scipy>=1.10
+
+# GPU-accelerated FISTA (steps_gpu_fista.py) additionally requires CuPy,
+# e.g. one of:
+#   cupy-cuda11x
+#   cupy-cuda12x
+# Install the build matching the local CUDA toolkit.
+
+# The IPOPT polish stage (steps_polish_ipopt.m / steps_polish_batch.m) runs
+# in MATLAB R2025b with matRad v3.2.2 and is not a Python dependency.
